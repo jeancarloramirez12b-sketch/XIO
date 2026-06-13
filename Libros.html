@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LIBRERÍA - Catálogo</title>
+    <link rel="stylesheet" href="Libros.css">
+</head>
+<body>
+
+    <header>
+        <nav class="menu-navegacion">
+            <ul>
+                <li><a href="Menú.html">Inicio</a></li>
+                <li><a href="Libros.html">Libros</a></li>
+                <li><a href="Categoría.html">Categoría</a></li>
+                <li><a href="Compra.html">Compra</a></li>
+            </ul>
+        </nav>
+    </header> 
+
+    <div class="contenedor-tienda">
+        <h1 class="title">VENTA DE LIBROS EN LÍNEA</h1>
+        
+        <table class="tabla-libros" cellspacing="85">
+            <tr>
+                <td class="celda-libro">
+                    <img class="imagen-portada" src="IMG/1.jfif" alt="Libro 1">
+                    <p class="genero">ECOLOGÍA</p>
+                    <h2 class="titulo-del-libro">El Cambio Climático</h2>
+                    <p class="precio">$25.000</p>
+                    <button class="boton-comprar" onclick="comprar('El Cambio Climático', 25000)">COMPRAR</button>
+                </td>
+                <td class="celda-libro">
+                    <img class="imagen-portada" src="IMG/2.jfif" alt="Libro 2">
+                    <p class="genero">SOSTENIBILIDAD</p>
+                    <h2 class="titulo-del-libro">Energías Limpias</h2>
+                    <p class="precio">$32.000</p>
+                    <button class="boton-comprar" onclick="comprar('Energías Limpias', 32000)">COMPRAR</button>
+                </td>
+                <td class="celda-libro">
+                    <img class="imagen-portada" src="IMG/10.jfif" alt="Libro 3">
+                    <p class="genero">NATURALEZA</p>
+                    <h2 class="titulo-del-libro">Planeta Verde</h2>
+                    <p class="precio">$18.500</p>
+                    <button class="boton-comprar" onclick="comprar('Planeta Verde', 18500)">COMPRAR</button>
+                </td>
+            </tr>
+        </table>
+        
+        <table class="tabla-libros" cellspacing="85">
+            <tr>
+                <td class="celda-libro">
+                    <img class="imagen-portada" src="IMG/4.jfif" alt="Libro 4">
+                    <p class="genero">MISTERIO</p>
+                    <h2 class="titulo-del-libro">El Secreto Oculto</h2>
+                    <p class="precio">$28.000</p>
+                    <button class="boton-comprar" onclick="comprar('El Secreto Oculto', 28000)">COMPRAR</button>
+                </td>
+                <td class="celda-libro">
+                    <img class="imagen-portada" src="IMG/9.jfif" alt="Libro 5">
+                    <p class="genero">DRAMA</p>
+                    <h2 class="titulo-del-libro">Bajo las Estrellas</h2>
+                    <p class="precio">$30.000</p>
+                    <button class="boton-comprar" onclick="comprar('Bajo las Estrellas', 30000)">COMPRAR</button>
+                </td>
+                <td class="celda-libro">
+                    <img class="imagen-portada" src="IMG/8.jfif" alt="Libro 6">
+                    <p class="genero">HISTÓRICA</p>
+                    <h2 class="titulo-del-libro">El Último Reino</h2>
+                    <p class="precio">$22.000</p>
+                    <button class="boton-comprar" onclick="comprar('El Último Reino', 22000)">COMPRAR</button>
+                </td>
+            </tr>
+        </table>
+
+         <table class="tabla-libros" cellspacing="85">
+            <tr>
+                <td class="celda-libro">
+                    <img class="imagen-portada" src="IMG/14.jfif" alt="Libro 4">
+                    <p class="genero">MISTERIO</p>
+                    <h2 class="titulo-del-libro">El Secreto Oculto</h2>
+                    <p class="precio">$18.000</p>
+                    <button class="boton-comprar" onclick="comprar('El Secreto Oculto', 28000)">COMPRAR</button>
+                </td>
+                <td class="celda-libro">
+                    <img class="imagen-portada" src="IMG/15.jfif" alt="Libro 5">
+                    <p class="genero">DRAMA</p>
+                    <h2 class="titulo-del-libro">Bajo las Estrellas</h2>
+                    <p class="precio">$43.000</p>
+                    <button class="boton-comprar" onclick="comprar('Bajo las Estrellas', 30000)">COMPRAR</button>
+                </td>
+                <td class="celda-libro">
+                    <img class="imagen-portada" src="IMG/16.jfif" alt="Libro 6">
+                    <p class="genero">HISTÓRICA</p>
+                    <h2 class="titulo-del-libro">El Último Reino</h2>
+                    <p class="precio">$82.000</p>
+                    <button class="boton-comprar" onclick="comprar('El Último Reino', 22000)">COMPRAR</button>
+                </td>
+            </tr>
+        </table>
+
+         <table class="tabla-libros" cellspacing="85">
+            <tr>
+                <td class="celda-libro">
+                    <img class="imagen-portada" src="IMG/11.jfif" alt="Libro 4">
+                    <p class="genero">MISTERIO</p>
+                    <h2 class="titulo-del-libro">El Secreto Oculto</h2>
+                    <p class="precio">$60.000</p>
+                    <button class="boton-comprar" onclick="comprar('El Secreto Oculto', 28000)">COMPRAR</button>
+                </td>
+                <td class="celda-libro">
+                    <img class="imagen-portada" src="IMG/12.jfif" alt="Libro 5">
+                    <p class="genero">DRAMA</p>
+                    <h2 class="titulo-del-libro">Bajo las Estrellas</h2>
+                    <p class="precio">$50.000</p>
+                    <button class="boton-comprar" onclick="comprar('Bajo las Estrellas', 30000)">COMPRAR</button>
+                </td>
+                <td class="celda-libro">
+                    <img class="imagen-portada" src="IMG/13.webp" alt="Libro 6">
+                    <p class="genero">HISTÓRICA</p>
+                    <h2 class="titulo-del-libro">El Último Reino</h2>
+                    <p class="precio">$22.000</p>
+                    <button class="boton-comprar" onclick="comprar('El Último Reino', 22000)">COMPRAR</button>
+                </td>
+            </tr>
+        </table>
+    </div>
+
+    <script>
+    function comprar(nombre, precio) {
+     
+        let listaLibros = localStorage.getItem("carrito_libros") || "";
+        let totalActual = parseInt(localStorage.getItem("carrito_total")) || 0;
+
+        listaLibros = listaLibros + "📖 " + nombre + " -------- $" + precio.toLocaleString() + " COP<br>";
+        
+        totalActual = totalActual + precio;
+
+        localStorage.setItem("carrito_libros", listaLibros);
+        localStorage.setItem("carrito_total", totalActual);
+
+        alert("¡Añadiste '" + nombre + "' al carrito!\nTotal acumulado: $" + totalActual.toLocaleString() + " COP");
+    }
+    </script>
+
+</body>
+</html>

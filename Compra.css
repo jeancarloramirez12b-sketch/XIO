@@ -1,0 +1,112 @@
+.menu-navegacion ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    background-color: #2da3d1a4;
+}
+
+.menu-navegacion li {
+    margin-right: 20px;
+}
+
+.menu-navegacion li a {
+    color: white;
+    text-decoration: none;
+    padding: 15px 20px;
+    display: block;
+    font-family: Arial, sans-serif;
+}
+
+.menu-navegacion li a:hover {
+    background-color: #555;
+}
+
+body {
+    font-family: Arial;
+    text-align: center;
+    background: rgb(255, 255, 255);
+    margin: 0;
+}
+
+.revista {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 40px;
+    gap: 15px;
+}
+
+.pagina-revista {
+    display: none; 
+    position: relative; 
+    width: 100%;
+    max-width: 650px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.pagina-revista.activa {
+    display: block; 
+}
+
+.foto-revista {
+    width: 100%;
+    height: auto;
+    max-height: 60vh;
+    display: block;
+    object-fit: cover;
+}
+
+.informacion-revista {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.85) 75%, rgba(0, 0, 0, 0));
+    
+    color: white;
+    padding: 40px 20px 20px 20px;
+    text-align: center;
+}
+
+.informacion-revista h2 {
+    font-size: 24px;
+    margin: 0 0 8px 0;
+}
+
+.informacion-revista p {
+    font-size: 16px;
+    line-height: 1.4;
+    margin: 0;
+}
+
+.btn-revista {
+    font-size: 30px;
+    background: rgb(125, 158, 250);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: 0.2s;
+}
+
+.btn-revista:hover {
+    background: #7e7e96;
+}
+/* Botón Gris clásico de tu catálogo */
+.boton-comprar {
+    background-color: #888888;
+    color: white;
+    border: none;
+    padding: 8px 0;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.boton-comprar:hover {
+    background-color: #3bd12da4; /* Pasa a verde como tu menú */
+}

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LIBRERÍA - Mi Carrito</title>
+    <link rel="stylesheet" href="Libros.css">
+</head>
+<body>
+
+    <header>
+        <nav class="menu-navegacion">
+            <ul>
+                <li><a href="Menú.html">Inicio</a></li>
+                <li><a href="Libros.html">Libros</a></li>
+                <li><a href="Categoría.html">Categoría</a></li>
+                <li><a href="Compra.html">Compra</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="contenedor-tienda" style="margin-top: 40px;">
+        <h1 class="title">🛒 MI CARRITO DE COMPRAS</h1>
+        
+        <table align="center" style="background-color: white; width: 450px; border: 1px solid #ccc; padding: 25px; border-collapse: collapse;">
+            <tr>
+                <td style="text-align: left; font-family: Arial, sans-serif;">
+                    
+                    <h2 style="text-align: center; margin-top: 0; color: #333;">Resumen de Compra</h2>
+                    <hr style="border: 1px dashed #ccc;">
+                    
+                    <p id="lista-de-libros" style="font-size: 14px; color: #444; line-height: 1.6; margin: 20px 0;">
+                        Tu carrito está vacío. ¡Ve a la sección Libros para añadir tus favoritos!
+                    </p>
+                    
+                    <hr style="border: 1px dashed #ccc;">
+                    
+                    <h3 style="text-align: center; margin: 20px 0; color: black;">
+                        Total a Pagar: <span id="gran-total" style="color: #3bd12da4;">$0 COP</span>
+                    </h3>
+                    
+                    <button class="boton-comprar" style="width: 100%; padding: 10px 0; font-size: 16px;" onclick="finalizarPedido()">
+                        FINALIZAR PEDIDO
+                    </button>
+                    
+                </td>
+            </tr>
+        </table>
+    </div>
+
+    <script>
+        let librosGuardados = localStorage.getItem("carrito_libros");
+        let dineroTotal = localStorage.getItem("carrito_total");
+
+        if (librosGuardados != null) {
+            
+            document.getElementById("lista-de-libros").innerHTML = librosGuardados;
+            
+            let dineroNumero = parseInt(dineroTotal);
+            document.getElementById("gran-total").innerText = "$" + dineroNumero.toLocaleString() + " COP";
+        }
+
+        function finalizarPedido() {
+            if (librosGuardados == null) {
+                alert("No has seleccionado nada. Agrega libros en la pestaña anterior.");
+            } else {
+                let dineroNumero = parseInt(dineroTotal);
+                alert("¡Pedido recibido con éxito!\n\nEl total a pagar es: $" + dineroNumero.toLocaleString() + " COP.\nGracias por tu compra.");
+                
+                // Borra por completo la memoria para dejar el carrito en blanco otra vez
+                localStorage.clear();
+
+                location.reload();
+            }
+        }
+    </script>
+
+</body>
+</html>

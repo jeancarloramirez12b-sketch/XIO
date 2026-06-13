@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LIBRERÍA - Inicio</title>
+    <link rel="stylesheet" href="Menu.css">
+</head>
+<body>
+
+    <header>
+        <nav class="menu-navegacion">
+            <ul>
+                <li><a href="Menú.html">Inicio</a></li>
+                <li><a href="Libros.html">Libros</a></li>
+                <li><a href="Categoría.html">Categoría</a></li>
+                <li><a href="Compra.html">Compra</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="derecha">
+        <h1 class="title">El CAMBIO CLIMATICO</h1>
+        
+        <div class="revista">
+            <button class="btn-revista" onclick="anterior()">❮</button>
+            <div class="pagina-revista activa">
+                <img class="foto-revista" src="IMG/infantil.jpg" alt="Portada Infantil">
+                <div class="informacion-revista">
+                    <h2>INFANTIL</h2>
+                    <p>Tenemos libros infantiles aptos para niños de 5 a 12 años</p>
+                </div>
+            </div>
+
+            <div class="pagina-revista">
+                <img class="foto-revista" src="IMG/terror.jpg" alt="Portada Terror">
+                <div class="informacion-revista">
+                    <h2>TERROR</h2>
+                    <p>También libros de terror en los que te puedes ambientar en ambientes de supenso, miedo, cosas sobrenaturales y demás.</p>
+                </div>
+            </div>
+
+            <div class="pagina-revista">
+                <img class="foto-revista" src="IMG/fantasia.webp" alt="Portada Fantasía">
+                <div class="informacion-revista">
+                    <h2>FANTASÍA</h2>
+                    <p>Libros con los que te pueden enrollar en un mundo de hadas, dragones, animales fantasticos, magia, brujeria y mucho más.</p>
+                </div>
+            </div>
+
+            <div class="pagina-revista">
+                <img class="foto-revista" src="IMG/ciencia ficcion.avif" alt="Portada Ciencia Ficción">
+                <div class="informacion-revista">
+                    <h2>CIENCIA FICCIÓN</h2>
+                    <p>También libros en los que se podran ver naves espaciales, tecnologías avanzadas, ovnis y mucho más.</p>
+                </div>
+            </div>
+     
+            <button class="btn-revista" onclick="siguiente()">❯</button>
+        </div>
+    </div>
+
+<script>
+
+    var posicionActual = 0;
+    var bloquesRevista = document.querySelectorAll('.pagina-revista');
+    var totalPaginas = bloquesRevista.length;
+    function siguiente() {
+       
+        posicionActual = posicionActual + 1;
+        if (posicionActual == totalPaginas) {
+            posicionActual = 0;
+        }
+        actualizarPantalla();
+    }
+
+    function anterior() {
+
+        posicionActual = posicionActual - 1;
+        if (posicionActual < 0) {
+            posicionActual = totalPaginas - 1;
+        }
+        actualizarPantalla();
+    }
+
+    function actualizarPantalla() {
+        for (var i = 0; i < totalPaginas; i = i + 1) {
+            bloquesRevista[i].classList.remove('activa');
+        }
+        bloquesRevista[posicionActual].classList.add('activa');
+    }
+</script>
+
+</body>
+</html>
